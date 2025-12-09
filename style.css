@@ -1,0 +1,91 @@
+/*
+элемент тег html{
+    то что ты настраиваешь: на какое значение идет настройка;
+}
+*/
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+body{
+    background-color: rgb(201, 201, 201);
+}
+header{
+    margin-top: 32px;
+}
+h1{
+    text-align: center;
+    font-family: Geneva, sans-serif;
+    font-weight: bolder;
+}
+.header-p{
+    text-align: center;
+    margin-top: 8px;
+    font-family: cursive;
+}
+.header-span{
+    color: white;
+    background-color: black;
+    padding: 2px 4px;
+}
+main{
+    width: 80%;
+    margin: 32px auto;/*Sololearn*/
+}
+img{
+    width: 100%;
+    height: auto;
+}
+section{
+    width: 65%;
+    float: left;
+}
+article{
+    margin-bottom: 24px;
+    box-shadow: 1px 0.5px 10px darkgray;
+    background-color: white;
+    font-family: Geneva, sans-serif;
+    font-weight: 500;
+}
+.blog-entry-content{
+    padding: 12px;
+}
+h5{
+    margin-top: 8px;
+}
+.blog-date{
+    color: gray;
+}
+.blog-description-bottom{
+    margin-top: 24px;
+}
+button{
+    padding: 8px 12px;
+    border: 1px solid gray;
+}
+.blog-comments{
+    float: right;
+    margin-top: 8px;
+}
+.blog-number{
+    color: white;
+    background-color: black;
+    padding: 2px 4px;
+}
+.right-container{
+    float: right;
+    margin-left: 5%;
+    width: 30%;
+}
+aside{
+    box-shadow: 1px 0.5px 10px darkgray;
+    background-color: white;
+    font-family: cursive;
+}
+.menu-content{
+    padding: 12px;
+}
+.menu-p{
+    margin-top: 8px;
+}
